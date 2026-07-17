@@ -1840,9 +1840,9 @@ UserInputService.InputBegan:Connect(function(input, gameProcessed)
 end)
 
 local function pulse()
-	root.Size = UDim2.fromOffset(rootSize - 8, 512)
+	root.Size = UDim2.fromOffset(rootSize - 8, 412)
 	TweenService:Create(root, TweenInfo.new(0.16, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
-		Size = UDim2.fromOffset(rootSize, 520),
+		Size = UDim2.fromOffset(rootSize, 420),
 	}):Play()
 end
 
