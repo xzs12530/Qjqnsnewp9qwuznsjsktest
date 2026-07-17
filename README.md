@@ -708,7 +708,7 @@ local root = make("Frame", {
 	BackgroundTransparency = 0,
 	BorderSizePixel = 0,
 	Position = UDim2.fromScale(0.5, 0.5),
-	Size = UDim2.fromOffset(rootSize, 520),
+	Size = UDim2.fromOffset(rootSize, 420),
 	ZIndex = 2,
 	ClipsDescendants = true,
 }, gui)
